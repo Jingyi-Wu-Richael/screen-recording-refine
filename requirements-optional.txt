@@ -1,0 +1,2 @@
+# Optional dependency for word-level voiceover timings.
+vosk>=0.3.45
